@@ -1,6 +1,7 @@
 ﻿#ifndef QT_SIMPLE_H
 #define QT_SIMPLE_H
 
+#include <QStyleFactory>
 #include "widget/panelWidget.h"
 
 class AutoWarSimple : public PanelWidget {

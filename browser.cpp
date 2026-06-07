@@ -101,7 +101,13 @@ int main(int argc, char *argv[]) {
     char **newArgvArray = new char *[argc];
     for (int i = 0; i < argc; ++i) newArgvArray[i] = newArgv[i];
 
-    QApplication app(argc, newArgvArray);
+    QCoreApplication::setAttribute(Qt::AA_EnableHighDpiScaling);
+    QCoreApplication::setAttribute(Qt::AA_UseOpenGLES);
+    QLocale::setDefault(QLocale(QLocale::Chinese, QLocale::China));
+
+    QApplication app(argc, argv);
+    QApplication::setStyle(QStyleFactory::create("Fusion"));
+
     AutoWarBrowser window;
     window.show();
     int result = QApplication::exec();

@@ -115,7 +115,13 @@ AutoWarSimple *AutoWarSimple::instance = nullptr;
 int main(int argc, char *argv[]) {
     state.scale = getScale();
 
+    QCoreApplication::setAttribute(Qt::AA_EnableHighDpiScaling);
+    QCoreApplication::setAttribute(Qt::AA_UseOpenGLES);
+    QLocale::setDefault(QLocale(QLocale::Chinese, QLocale::China));
+
     QApplication app(argc, argv);
+    QApplication::setStyle(QStyleFactory::create("Fusion"));
+
     AutoWarSimple window;
     window.show();
     return QApplication::exec();

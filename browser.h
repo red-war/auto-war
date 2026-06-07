@@ -3,6 +3,7 @@
 
 #include <QAction>
 #include <QMessageBox>
+#include <QStyleFactory>
 #include <QWebEngineView>
 #include <QWebEngineProfile>
 #include <QWebEngineSettings>
